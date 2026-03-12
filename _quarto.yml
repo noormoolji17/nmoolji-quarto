@@ -1,0 +1,24 @@
+project:
+  type: website 
+
+execute: 
+  freeze: auto
+
+website:
+  title: "Noor Moolji" 
+  navbar:
+    background: primary 
+    search: true
+    left:
+      - href: research/index.qmd
+        text: Research
+      - href: teaching/index.qmd
+        text: Teaching Resources
+      - href: CV/cv.pdf
+        text: CV 
+        
+
+format:
+  html:
+    theme: journal 
+    from: markdown+emoji
