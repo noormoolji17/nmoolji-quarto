@@ -1,0 +1,18 @@
+---
+title: "Noor Fatima Moolji"
+description: Masters student
+about: 
+  template: jolla
+  image-shape: round
+  links: 
+    
+    - text: "{{< fa brands github >}} Github"
+      href: https://github.com/noormoolji17
+    - text: "{{< fa envelope >}} Email"
+      href: "mailto:noormoolji17@gmail.com"
+---
+
+I'm Noor, a Masters of Business Analytics student at Monash University. I am . My main research interests are in visual statistics, statistical philosophy, and computational statistics. 
+
+
+
